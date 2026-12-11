@@ -10,3 +10,8 @@ Derive more formats from that conversion's ID without converting again:
 
 Local runs use native images through the person's Codex sign-in by default; external images run only with `--image-backend external`, which uses the person's own `OPENAI_API_KEY`; pass it only when they ask.
 
+To redraw picture layers of a hosted LayerDoc as SVG, name them by `z` (each buys one redrawing; the picture stays beside it):
+
+    12ui vectorize <layerdoc.json> --layers <z,z> --out-dir <dir>
+
+It writes the new LayerDoc, a per-layer report and the page before and after. Nothing judges the drawing, and a redraw can change small text, numbers and fine data: open both pages and look before keeping it; otherwise keep the original LayerDoc. Keep the inline `<svg>` the HTML build paints; never rasterize it.

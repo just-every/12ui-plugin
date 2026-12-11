@@ -9,7 +9,7 @@ If the `12ui` CLI is not present, run `npx -y @12ui/design cli install` once.
 
 Code-generating models converge on a narrow band of visual defaults and cannot see that convergence from inside it. 12ui explores distinct directions in hierarchy, composition, and typography with image models and corpus-grounded generation.
 
-Start where you already are: a new screen or page the user will choose among goes to the Design workspace (§8), not to `12ui draft` or images in chat, even when project notes name `12ui draft`; a finished design image to §3, an existing interface that should get better to §6, a rough concept no user will choose among to §1, and reference imagery as the deliverable to §5. Each command prints the next, and `12ui <command> --help` prints its flags and choices. The CLI selects and checks the execution engine. Read [outputs.md](outputs.md) for LayerDoc, fixed HTML, SVG, PSD, PPTX or Sketch, or to use the person's own OpenAI key.
+Start where you already are: a new screen or page the user will choose among goes to the Design workspace (§8), not to `12ui draft` or images in chat, even when project notes name `12ui draft`; a finished design image to §3, an existing interface that should get better to §6, a rough concept no user will choose among to §1, and reference imagery as the deliverable to §5. Each command prints the next; `12ui <command> --help` prints its flags and choices. The CLI selects and checks the execution engine. Read [outputs.md](outputs.md) for LayerDoc, fixed HTML, SVG, PSD, PPTX or Sketch, vectorizing, or the person's OpenAI key.
 
 ## 1. Draft
 
