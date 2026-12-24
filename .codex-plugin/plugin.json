@@ -1,7 +1,7 @@
 {
   "name": "12ui-design",
-  "version": "0.2.140",
-  "description": "Search real design references, draft visual directions, expand an approved design into complete pages, and convert finished images into production-ready code.",
+  "version": "0.2.141",
+  "description": "Draft interface options with hosted 12ui, choose a design image, and turn it into responsive code and editable assets. Draft uses a 12ui sign-in and the free allowance or prepaid balance.",
   "author": {
     "name": "12ui",
     "email": "support@12ui.com",
@@ -22,7 +22,7 @@
   "interface": {
     "displayName": "12ui Design",
     "shortDescription": "Design interfaces from images",
-    "longDescription": "Search real design references, draft visual directions, expand an approved design into complete pages, and convert finished images into production-ready code.",
+    "longDescription": "Draft interface options with hosted 12ui, choose a design image, and turn it into responsive code and editable assets. Draft uses a 12ui sign-in and the free allowance or prepaid balance.",
     "developerName": "12ui",
     "category": "Creativity",
     "capabilities": [
