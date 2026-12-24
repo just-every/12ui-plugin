@@ -1,7 +1,7 @@
 {
   "name": "12ui-design",
   "displayName": "12ui Design",
-  "version": "0.2.141",
+  "version": "0.2.142",
   "description": "Draft interface options with 12ui in Claude Code, choose an image, and turn it into editable code. Open the Design workspace on request to explore and edit options.",
   "author": {
     "name": "12ui",

@@ -6,7 +6,7 @@ Ask for the Design workspace to explore more options, edit with a note and hand 
 
 Works in Claude Code on a computer with Node.js. Your agent installs the 12ui command line once. The pane needs Claude Code 2.1.287 or later, in the terminal or the Desktop app's Code tab. Claude Code may ask you to approve the draw command reaching design.12ui.com.
 
-Version 0.2.141. Install with `claude plugin marketplace add just-every/12ui-plugin`, then `claude plugin install 12ui-design@12ui-plugin`.
+Version 0.2.142. Install with `claude plugin marketplace add just-every/12ui-plugin`, then `claude plugin install 12ui-design@12ui-plugin`.
 
 ## Requirements
 
@@ -105,7 +105,7 @@ Ask for a Design workspace to use local Codex for drawing or to open a gallery
 for a finished CLI draft. The hosted service lives at [12ui.com](https://12ui.com/).
 
 This repository is generated from the private 12ui implementation at the exact
-`@12ui/design` release revision. Version **0.2.141** matches the npm package.
+`@12ui/design` release revision. Version **0.2.142** matches the npm package.
 
 ### Install as a Codex plugin
 
@@ -148,9 +148,9 @@ command line supports before a run.
 
 ### Manual directory upload
 
-Each GitHub release attaches `12ui-design-0.2.141.zip`, the validated
+Each GitHub release attaches `12ui-design-0.2.142.zip`, the validated
 plugin with the manifest and skill at the archive root, and
-`12ui-design-0.2.141-openai.zip`, its skills-only form for the OpenAI
+`12ui-design-0.2.142-openai.zip`, its skills-only form for the OpenAI
 Plugins Directory manual upload flow. Directory publication is managed
 separately from this release. Check the listing's connector before publishing
 an update. The hosted Draft OAuth connector is `https://mcp.12ui.com/`, and the
@@ -160,7 +160,7 @@ separate Design workspace server is `https://design.12ui.com/mcp`.
 
 Every release is generated from a fixed allowlist, validated for exact skill,
 icon, manifest, and marketplace parity, packaged as a zip, tagged
-`design-v0.2.141`, and published only after the matching npm release
+`design-v0.2.142`, and published only after the matching npm release
 completes. Do not edit generated files directly; changes must originate in the
 12ui release source.
 
