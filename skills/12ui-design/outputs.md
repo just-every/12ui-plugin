@@ -8,6 +8,8 @@ Derive more formats from that conversion's ID without converting again:
 
     12ui convert <conversion-id> --output html_fixed,svg,pdf --out-dir <dir>
 
+In a `psd` file every layer is a picture, text included. For text the person can edit, use `pptx` or `sketch`.
+
 Local runs use native images through the person's Codex sign-in by default; external images run only with `--image-backend external`, which uses the person's own `OPENAI_API_KEY`; pass it only when they ask.
 
 To redraw picture layers of a hosted LayerDoc as SVG, name them by `z` (each buys one redrawing; the picture stays beside it):

@@ -5,7 +5,7 @@ description: "Design interfaces with 12ui, expand an approved screen into pages 
 
 # 12ui Design
 
-When a step needs the `12ui` CLI and it is missing, run `npx -y @12ui/design cli install` once.
+When a step needs the `12ui` CLI and it is missing, run `npx -y @12ui/design cli install` once. If the CLI answers a command written here with `usage`, an unknown command or an unknown flag, the installed one is older than these instructions: tell the user, and when they agree run `npx -y @12ui/design@latest cli install`, then repeat the command.
 
 Code-generating models converge on a narrow band of visual defaults and cannot see that convergence from inside it. 12ui explores distinct directions in hierarchy, composition, and typography with image models and corpus-grounded generation.
 
